@@ -1,6 +1,6 @@
 # Comparing MD5, SHA-256, and SHA-512 Execution Scaling and Measurement Overhead
 
-Reproducibility package for the Vistula University **Architecture of Computer Systems (CII3SE003CI)** research paper by **Iwin Siju (Student ID: 77512)**, November 2026.
+Reproducibility package for the Vistula University **Architecture of Computer Systems (CII3SE003CI)** research paper by **Iwin Siju **,ovember 2026.
 
 ## Overview
 This repository contains the PowerShell benchmark script, raw timing data, hardware telemetry, and Python summary script used to compare **MD5**, **SHA-256**, and **SHA-512** on a consumer Windows 11 laptop across two native Windows utilities (`CertUtil.exe` and PowerShell `Get-FileHash`) and two storage paths (a 6 GB ImDisk RAM disk and the local SSD).
